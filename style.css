@@ -1,0 +1,130 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Playfair+Display:wght@600&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg,
+            #fff7f5,
+            #ffe7f3,
+            #f5ecff,
+            #fff9d9);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 50px 20px;
+    color: #444;
+}
+#clock {
+    position: fixed;
+    top: 20px;
+    right: 30px;
+    background: white;
+    padding: 12px 20px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, .08);
+    font-weight: 600;
+    color: #555;
+    letter-spacing: 1px;
+}
+h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    color: #6d5677;
+    margin-bottom: 35px;
+}
+label {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+input {
+    width: 320px;
+    padding: 14px;
+    border: none;
+    outline: none;
+    border-radius: 15px;
+    font-size: 17px;
+    background: white;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, .08);
+}
+button {
+    margin-top: 25px;
+    padding: 14px 45px;
+    border: none;
+    border-radius: 15px;
+    background: #b68cb8;
+    color: white;
+    cursor: pointer;
+    font-size: 17px;
+    transition: .3s;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, .12);
+}
+button:hover {
+    background: #9c76a2;
+    transform: translateY(-2px);
+}
+#suggestions {
+    width: 320px;
+    background: white;
+    border-radius: 0 0 15px 15px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, .08);
+}
+.item {
+    padding: 12px 15px;
+    cursor: pointer;
+    transition: .3s;
+}
+.item:hover {
+    background: #fdeef6;
+}
+#output {
+    margin-top: 40px;
+    width: 700px;
+    max-width: 95%;
+}
+.card {
+    background: white;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, .08);
+}
+.card h3 {
+    font-family: 'Playfair Display', serif;
+    color: #6d5677;
+    margin-bottom: 15px;
+}
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+.box {
+    background: #faf6ff;
+    padding: 18px;
+    border-radius: 15px;
+    transition: .3s;
+
+}
+.box:hover {
+    transform: translateY(-5px);
+    background: #fff5fa;
+}
+.box span {
+    display: block;
+    color: #888;
+    margin-bottom: 6px;
+    font-size: 14px;
+}
+.box p {
+    font-weight: 600;
+    color: #555;
+    font-size: 17px;
+}
+img {
+    width: 90px;
+}
